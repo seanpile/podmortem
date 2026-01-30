@@ -1,0 +1,12 @@
+# Binaries
+/podmortem
+*.exe
+
+# IDE
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# OS files
+.DS_Store
